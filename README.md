@@ -1,0 +1,10 @@
+<img width="1280" height="800" alt="Cuplikan layar 2026-12-02 095138" src="https://github.com/user-attachments/assets/5d1a321d-2128-4cdc-b620-995814fb9215" />
+<img width="1280" height="799" alt="Cuplikan layar 2026-12-02 101617" src="https://github.com/user-attachments/assets/417339da-fcb5-45e8-8f2c-553c7ce82c62" />
+<img width="1280" height="800" alt="Cuplikan layar 2026-12-02 100023" src="https://github.com/user-attachments/assets/0cccb55e-31aa-49ca-83f2-ca57a25adeff" />
+<img width="1280" height="800" alt="Cuplikan layar 2026-12-02 100209" src="https://github.com/user-attachments/assets/2a467e92-fe70-47a6-bcbf-31caca3d8943" />
+<img width="1280" height="799" alt="Cuplikan layar 2026-12-02 101617" src="https://github.com/user-attachments/assets/d780678c-9e0b-4a5f-9e93-d9c579af9733" />
+<img width="1280" height="800" alt="Cuplikan layar 2026-12-02 102022" src="https://github.com/user-attachments/assets/7dfdb0c3-94a0-4d48-a956-5f85a5e27a83" />
+<img width="1280" height="800" alt="Cuplikan layar 2026-12-02 102246" src="https://github.com/user-attachments/assets/47ff66f6-36fb-4d87-9054-37ffccb898de" />
+<img width="1280" height="800" alt="Cuplikan layar 2026-12-02 102331" src="https://github.com/user-attachments/assets/839315dc-a4d4-4270-a151-7adc0b9ed97e" />
+<img width="1280" height="800" alt="Cuplikan layar 2026-12-02 094926" src="https://github.com/user-attachments/assets/f82eac07-9c05-4ef7-b3db-544bc72bbb01" />
+<img width="1280" height="760" alt="Cuplikan layar 2026-12-02 094530" src="https://github.com/user-attachments/assets/d50fe3e8-c2a7-4d78-adec-59cd483a8491" />
